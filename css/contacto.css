@@ -1,0 +1,194 @@
+body {
+  background-color: #fff8ca;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+}
+main {
+  flex-grow: 1;
+}
+
+h1{
+  text-align: center;
+  font-style: italic;
+  font-size: 50px;
+  color: black;
+  background-color: #fff4abfd;
+  margin: 2%;
+  border-style:groove;
+  border-color: #fff8ca;
+  
+}
+h2{
+  text-align: justify;
+  font-style: italic;
+  font-size: 20px;
+  color: black;
+  background-color: #fff8ca ;
+  height: 15px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 7px;
+}
+nav {
+
+  background-color:  #fced8afd;
+  height: 50px;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.inicio {
+  margin: 0 10px;
+  
+  
+}
+.nav {
+  
+  margin-right: 30px;
+  margin: 0 10px;
+  padding-left: 20% ;
+}
+
+a {
+  color: #5a573e;
+ 
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+li {
+  list-style-type: none;
+}
+.contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 3%;
+}
+
+.contabuela {
+  width: 30%;
+  padding-left: 10%;
+}
+
+form {
+  width: 400px;
+  margin: 20px auto;
+  background-color: #484534fd;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #edd871;
+  padding-right: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+button[type="submit"] {
+  background-color: #8b0000;
+  color: #ffffff;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #6b0000;
+}
+
+#captchaText {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#resultadoContainer {
+  margin-top: 20px;
+  background-color: #484534fd;
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+#resultadoContainer h3 {
+  font-size: 20px;
+  color: #edd871;
+}
+
+#resultadoContainer p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  padding-right: 15px;
+}
+#resultadoContainer h3 {
+  font-size: 20px;
+  color: #edd871;
+  padding-right: 15px;
+}
+
+#resultadoContainer p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #edd871;
+  padding-right: 15px;
+}
+button[type="button"] {
+  background-color: #8b0000;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button[type="button"]:hover {
+  background-color: #6b0000;
+}
+
+#errorContainer {
+  margin-top: 10px;
+  color: #8b0000;
+  font-size: 14px;
+}
+.contresult {
+  display: none;
+  padding-right: 40px;
+}
+.contform {
+  padding-right: 40px;
+}
+footer {
+  padding: 20px;
+  padding-top: 77px;
+  text-align: center;
+}

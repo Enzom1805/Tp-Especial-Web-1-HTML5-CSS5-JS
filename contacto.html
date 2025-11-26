@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="../css/contacto.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Recetario de la Tía Elba</h1>
+    </div>
+    <nav>
+      <ul>
+        <li class="inicio"><a href="index.html">Inicio</a></li>
+        <li class="nav"><a href="acercade.html">Acerca de</a></li>
+        <li class="nav"><a href="servicio.html">Servicios</a></li>
+        <li class="nav"><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <h2>Recetas caseras que endulzan el alma: la Tía Elba se mantiene en contacto con vos.</h2>
+  <div class="contenedor">
+    <div class="contabuela">
+      <img src="../img/logo.png" alt="abuela contacto">
+    </div>
+    <div id="formContainer" class="contform">
+    <form onsubmit="return verificarCaptcha(event)">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" required><br><br>
+
+      <label for="email">Correo Electrónico:</label>
+      <input type="email" id="email" required><br><br>
+
+      <label for="contrasena">Contraseña:</label>
+      <input type="password" id="contrasena" required><br><br>
+
+      <label for="captcha">Captcha:</label>
+      <input type="text" id="captchaInput" required>
+      <p id="captchaText"></p><br>
+      <button type="button" onclick="refreshCaptcha()">Refrescar</button><br><br>
+
+      <button type="submit">Enviar</button>
+    </form>
+    </div>
+
+    <div id="resultadoContainer" class="contresult">
+      <h2>¡Captcha correcto! Gracias por mantenerte en contacto con nosotros!</h2>
+      <h3>Información ingresada:</h3>
+      <p id="resultNombre"></p>
+      <p id="resultEmail"></p>
+    </div>
+  
+    <div id="errorContainer" class="hidden"></div>
+
+  <script src="..\js\Captcha.js"></script>
+  </div>
+  <footer>© 2023 El Recetario de la Tía Elba. Todos los derechos reservados.</footer>
+</body>
+</html>

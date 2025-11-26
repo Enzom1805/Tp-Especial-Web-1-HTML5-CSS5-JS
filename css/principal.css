@@ -1,0 +1,185 @@
+body {
+  background-color: #fff8ca;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+}
+
+main {
+  flex-grow: 1;
+}
+
+h1 {
+  text-align: center;
+  font-style: italic;
+  font-size: 50px;
+  color: black;
+  background-color: #fff4abfd;
+  margin: 2%;
+  border-style: groove;
+  border-color: #fff8ca;
+
+}
+
+
+nav {
+  background-color: #fced8afd;
+  height: 50px;
+}
+
+
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.inicio {
+  margin: 0 10px;
+
+
+}
+
+.nav {
+  margin-right: 30px;
+  margin: 0 10px;
+  padding-left: 20%;
+}
+
+a {
+  color: #5a573e;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+li {
+  list-style-type: none;
+}
+
+h2 {
+  text-align: justify;
+  font-style: italic;
+  font-size: 20px;
+  color: black;
+  background-color: #fff8ca;
+  height: 15px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 7px;
+}
+
+
+.contenedor {
+  display: flex;
+  padding-left: 10px;
+}
+
+.budincont {
+
+  width: 25%;
+
+}
+
+.masitacont {
+  width: 25%
+}
+
+.manzanacont {
+  width: 25%
+}
+
+
+.biograf {
+  background-color: #fff29c;
+  font-size: 17px;
+  color: black;
+  width: 25%;
+  padding-left: 5px;
+  border-color: #ff9756ed;
+  border-style: double;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.budin {
+  width: 300px;
+  height: 200px;
+  transform-origin: center;
+  border-style: double;
+  border-color: #ff9756ed;
+}
+
+.masitas {
+  width: 300px;
+  height: 200px;
+  transform-origin: center;
+  border-style: double;
+  border-color: #ff9756ed;
+}
+
+.torta {
+  width: 300px;
+  height: 200px;
+  transform-origin: center;
+  border-style: double;
+  border-color: #ff9756ed;
+}
+
+.budin:hover {
+  animation: pulse 2s infinite;
+}
+
+.masitas:hover {
+  animation: pulse 2s infinite;
+}
+
+.torta:hover {
+  animation: pulse 2s infinite;
+}
+
+.textoa {
+  font-size: 17px;
+  padding-right: 15px;
+  width: 300px;
+}
+
+.textob {
+  font-size: 17px;
+  padding-right: 15px;
+  width: 300px;
+}
+
+.textoc {
+  font-size: 17px;
+  padding-right: 15px;
+  width: 300px;
+}
+
+
+
+footer {
+  padding: 20px;
+  padding-top: 77px;
+  text-align: center;
+}
